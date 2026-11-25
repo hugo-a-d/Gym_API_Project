@@ -1,4 +1,5 @@
 import re
+from contextlib import asynccontextmanager
 from datetime import date as Date, datetime
 from typing import Annotated, Optional
 from fastapi import FastAPI, Form
@@ -11,10 +12,16 @@ from utils import ScaleWeight, RowerCardio
 
 app = FastAPI()
 
-    
-@app.on_event("startup") # look up Lifespan events as this old
-def startup():
+@asynccontextmanager
+async def lifespan(app):
     init_db()
+    yield
+
+app = FastAPI(lifespan=lifespan)
+    
+#@app.on_event("startup") # look up Lifespan events as this old
+#def startup():
+#    init_db()
 
 @app.get("/", include_in_schema=False)
 def home():

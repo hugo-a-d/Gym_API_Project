@@ -8,3 +8,4 @@ THe plan is run this as a docker container on a server via proxmox and secure th
 TO DO:
 containerise it 
 make it look pretty
+apply git ignore to py cache across the whole repo
