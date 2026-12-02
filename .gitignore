@@ -1,6 +1,7 @@
-__pycache__/*
-.vscode/*
+__pycache__/
+*.pyc
+.venv/
+.vscode/
 .env
 .envrc
-data/*
-dockercompose.yml
+data/

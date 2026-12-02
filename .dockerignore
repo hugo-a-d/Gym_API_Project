@@ -1,5 +1,9 @@
+.git
 .github
-__pycache__
+.venv
 .vscode
 .env
 .envrc
+data/
+**/__pycache__
+**/*.pyc

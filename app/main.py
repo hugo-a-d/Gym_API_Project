@@ -7,7 +7,7 @@ from fastapi.responses import HTMLResponse, FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, BeforeValidator, ConfigDict
 from db import get_conn, init_db
-from utils import ScaleWeight, RowerCardio
+from utils.models import ScaleWeight, RowerCardio
 
 
 app = FastAPI()
